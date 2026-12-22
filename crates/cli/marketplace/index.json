@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-10-28T12:00:00Z",
+  "updated": "2026-12-22T08:34:30Z",
   "plugins": [
     {
       "id": "slack",
@@ -778,6 +778,21 @@
         "kling": { "type": "http", "url": "https://klingai.com/mcp", "auth": { "type": "oauth" } }
       },
       "tools": { "readonly": ["who_am_i", "motion_library_list", "element_list", "element_get", "query_tasks", "query_membership_and_credits"] }
+    },
+    {
+      "id": "levea",
+      "name": "Levea",
+      "description": "Edit video on Levea's cloud editor: cuts, captions, vertical reframes, color, motion graphics, and MP4 export.",
+      "category": "design",
+      "author": "Levea",
+      "version": "1",
+      "icon": "scissors",
+      "homepage": "https://github.com/brajendrak00068/agentic-ai-video-production",
+      "tags": ["video", "video editing", "captions", "subtitles", "reels", "podcast", "motion graphics"],
+      "servers": {
+        "levea": { "type": "http", "url": "https://api.livecore.ai/api/v1/misc/mcp", "auth": { "type": "oauth" } }
+      },
+      "tools": { "readonly": ["check_job_status", "check_task_status", "editor_health", "get_action_schema", "get_brand_kit", "get_project", "list_assets", "list_brand_kits", "list_caption_templates", "list_projects", "list_shader_effects", "load_skill", "read_skill_resource", "render_preview", "search_skills", "search_tools", "timeline_view"] }
     },
     {
       "id": "cloudflare",
